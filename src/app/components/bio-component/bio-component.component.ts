@@ -18,13 +18,16 @@ export class BioComponentComponent implements OnInit {
   public handleClick(eventName: string) {
     switch(eventName) {
       case 'facebook':
-        window.open("https://www.facebook.com/NguyenTrongDuong.vn");
+        window.open("https://www.facebook.com/trainghiemcungduong");
         break;
       case 'tiktok':
-        window.open("https://www.tiktok.com/@ng.tr.duong_review");
+        window.open("https://www.tiktok.com/@trai_nghiem_cung_duong");
         break;
       case 'instagram':
         window.open("https://www.instagram.com/_duongnguyen.97");
+        break;
+      case 'youtube':
+        window.open("https://www.youtube.com/@trainghiemcungduong");
         break;
       default:
         break;
